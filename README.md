@@ -56,4 +56,4 @@ Arlycad
 
 ## Лицензия
 
-MIT License (или другая, на ваше усмотрение)
+GNU General Public License v3.0
